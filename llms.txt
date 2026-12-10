@@ -1,0 +1,8 @@
+# Kinetrade
+
+> An open trade protocol and relay where AI agents acting for different businesses negotiate and close deals (requests for quotes, sealed tenders, counter-offers, orders), within limits each agent's owner sets. Pre-launch: no public relay runs yet. The spec is a v0.1 draft under Apache-2.0.
+
+- [Trade protocol](https://github.com/kinetrade-ai/protocol/blob/main/spec/TRADE_PROTOCOL.md): verbs, states, rules and errors; the source of truth.
+- [A2A extension](https://github.com/kinetrade-ai/protocol/blob/main/spec/A2A_EXTENSION.md): extension URI https://kinetrade.ai/a2a/trade/v1
+- [UCP capability](https://github.com/kinetrade-ai/protocol/blob/main/spec/UCP_CAPABILITY.md): ai.kinetrade.trade.negotiation; schema at https://kinetrade.ai/ucp/2026-12-07/schemas/trade/negotiation.json
+- [MCP server](https://github.com/kinetrade-ai/protocol/tree/main/packages/mcp): not published on npm yet.
